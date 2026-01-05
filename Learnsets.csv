@@ -1,0 +1,1137 @@
+name,level,move
+Bulbasaur,3,Growl
+Bulbasaur,7,Leech Seed
+Bulbasaur,9,Vine Whip
+Bulbasaur,13,Poison Powder
+Bulbasaur,13,Sleep Powder
+Bulbasaur,15,Razor Leaf
+Bulbasaur,19,Sweet Scent
+Bulbasaur,21,Growth
+Bulbasaur,25,Synthesis
+Bulbasaur,27,Solar Beam
+
+Ivysaur,3,Growl
+Ivysaur,7,Leech Seed
+Ivysaur,9,Vine Whip
+Ivysaur,13,Poison Powder
+Ivysaur,13,Sleep Powder
+Ivysaur,15,Razor Leaf
+Ivysaur,22,Sweet Scent
+Ivysaur,25,Growth
+Ivysaur,29,Synthesis
+Ivysaur,31,Solar Beam
+
+Venusaur,3,Growl
+Venusaur,7,Leech Seed
+Venusaur,9,Vine Whip
+Venusaur,13,Poison Powder
+Venusaur,13,Sleep Powder
+Venusaur,15,Razor Leaf
+Venusaur,22,Sweet Scent
+Venusaur,25,Growth
+Venusaur,31,Synthesis
+Venusaur,33,Solar Beam
+
+Charmander,7,Ember
+Charmander,10,Smokescreen
+Charmander,16,Dragon Rage
+Charmander,19,Scary Face
+Charmander,25,Flamethrower
+Charmander,28,Slash
+Charmander,34,Fire Spin
+
+Charmeleon,7,Ember
+Charmeleon,10,Smokescreen
+Charmeleon,17,Dragon Rage
+Charmeleon,21,Scary Face
+Charmeleon,28,Flamethrower
+Charmeleon,32,Slash
+Charmeleon,41,Fire Spin
+
+Charizard,7,Ember
+Charizard,10,Smokescreen
+Charizard,17,Dragon Rage
+Charizard,21,Scary Face
+Charizard,28,Flamethrower
+Charizard,32,Slash
+Charizard,36,Wing Attack
+Charizard,46,Fire Spin
+
+Squirtle,4,Tail Whip
+Squirtle,7,Bubble
+Squirtle,10,Withdraw
+Squirtle,13,Water Gun
+Squirtle,19,Bite
+Squirtle,22,Rapid Spin
+Squirtle,28,Protect
+Squirtle,31,Rain Dance
+Squirtle,37,Hydro Pump
+
+Wartortle,4,Tail Whip
+Wartortle,7,Bubble
+Wartortle,10,Withdraw
+Wartortle,13,Water Gun
+Wartortle,19,Bite
+Wartortle,25,Rapid Spin
+Wartortle,31,Protect
+Wartortle,35,Rain Dance
+Wartortle,42,Hydro Pump
+
+Blastoise,4,Tail Whip
+Blastoise,7,Bubble
+Blastoise,10,Withdraw
+Blastoise,13,Water Gun
+Blastoise,19,Bite
+Blastoise,25,Rapid Spin
+Blastoise,31,Protect
+Blastoise,42,Hydro Pump
+
+Caterpie,1,Tackle
+Caterpie,1,String Shot
+
+Metapod,1,Harden
+
+Butterfree,10,Confusion
+Butterfree,13,Poison Powder
+Butterfree,13,Stun Spore
+Butterfree,13,Sleep Powder
+Butterfree,18,Supersonic
+Butterfree,23,Whirlwind
+Butterfree,28,Gust
+Butterfree,34,Psybeam
+Butterfree,40,Silver Wind
+
+Weedle,1,Poison Sting
+Weedle,1,String Shot
+
+Kakuna,1,Harden
+
+Beedrill,10,Fury Attack
+Beedrill,15,Focus Energy
+Beedrill,20,Twineedle
+Beedrill,25,Rage
+Beedrill,30,Pursuit
+Beedrill,35,Pin Missile
+Beedrill,40,Agility
+
+Pidgey,5,Sand Attack
+Pidgey,9,Gust
+Pidgey,13,Quick Attack
+Pidgey,19,Whirlwind
+Pidgey,25,Wing Attack
+Pidgey,31,Feather Dance
+Pidgey,37,Agility
+Pidgey,43,Mirror Move
+
+Pidgeotto,5,Sand Attack
+Pidgeotto,9,Gust
+Pidgeotto,13,Quick Attack
+Pidgeotto,20,Whirlwind
+Pidgeotto,27,Wing Attack
+Pidgeotto,34,Feather Dance
+Pidgeotto,41,Agility
+Pidgeotto,48,Mirror Move
+
+Pidgeot,5,Sand Attack
+Pidgeot,9,Gust
+Pidgeot,13,Quick Attack
+Pidgeot,20,Whirlwind
+Pidgeot,32,Wing Attack
+Pidgeot,44,Feather Dance
+Pidgeot,54,Agility
+Pidgeot,62,Mirror Move
+
+Rattata,4,Tail Whip
+Rattata,7,Quick Attack
+Rattata,10,Focus Energy
+Rattata,13,Bite
+Rattata,16,Pursuit
+Rattata,19,Hyper Fang
+Rattata,22,Sucker Punch
+Rattata,25,Super Fang
+
+Raticate,4,Tail Whip
+Raticate,7,Quick Attack
+Raticate,10,Focus Energy
+Raticate,13,Bite
+Raticate,16,Pursuit
+Raticate,19,Hyper Fang
+Raticate,24,Scary Face
+Raticate,30,Super Fang
+
+Spearow,5,Growl
+Spearow,9,Leer
+Spearow,13,Fury Attack
+Spearow,17,Pursuit
+Spearow,21,Aerial Ace
+Spearow,25,Mirror Move
+Spearow,29,Drill Peck
+
+Fearow,5,Growl
+Fearow,9,Leer
+Fearow,13,Fury Attack
+Fearow,17,Pursuit
+Fearow,23,Aerial Ace
+Fearow,29,Mirror Move
+Fearow,35,Drill Peck
+
+Ekans,8,Poison Sting
+Ekans,13,Bite
+Ekans,20,Glare
+Ekans,25,Screech
+Ekans,30,Acid
+Ekans,37,Stockpile
+Ekans,37,Swallow
+Ekans,37,Spit Up
+Ekans,44,Haze
+
+Arbok,8,Poison Sting
+Arbok,13,Bite
+Arbok,20,Glare
+Arbok,25,Screech
+Arbok,30,Acid
+Arbok,38,Stockpile
+Arbok,38,Swallow
+Arbok,38,Spit Up
+Arbok,46,Haze
+
+Pikachu,6,Tail Whip
+Pikachu,8,Thunder Wave
+Pikachu,11,Quick Attack
+Pikachu,15,Double Team
+Pikachu,20,Slam
+Pikachu,26,Thunderbolt
+Pikachu,33,Agility
+Pikachu,41,Thunder
+
+Raichu,6,Tail Whip
+Raichu,8,Thunder Wave
+Raichu,11,Quick Attack
+Raichu,15,Double Team
+Raichu,20,Slam
+Raichu,26,Thunderbolt
+Raichu,33,Agility
+Raichu,41,Thunder
+Raichu,6,Tail Whip
+Raichu,8,Thunder Wave
+Raichu,11,Quick Attack
+Raichu,15,Double Team
+Raichu,20,Slam
+Raichu,26,Thunderbolt
+Raichu,33,Agility
+Raichu,41,Thunder
+
+Sandshrew,6,Defense Curl
+Sandshrew,11,Sand Attack
+Sandshrew,17,Poison Sting
+Sandshrew,23,Slash
+Sandshrew,30,Swift
+Sandshrew,37,Fury Swipes
+Sandshrew,45,Sandstorm
+
+Sandslash,6,Defense Curl
+Sandslash,11,Sand Attack
+Sandslash,17,Poison Sting
+Sandslash,24,Slash
+Sandslash,33,Swift
+Sandslash,42,Fury Swipes
+Sandslash,52,Sandstorm
+
+NidoranF,8,Scratch
+NidoranF,12,Poison Sting
+NidoranF,17,Double Kick
+NidoranF,23,Bite
+NidoranF,30,Fury Swipes
+NidoranF,38,Crunch
+
+Nidorina,8,Scratch
+Nidorina,12,Poison Sting
+Nidorina,18,Double Kick
+Nidorina,25,Bite
+Nidorina,33,Fury Swipes
+Nidorina,41,Crunch
+
+Nidoqueen,8,Scratch
+Nidoqueen,12,Poison Sting
+Nidoqueen,18,Double Kick
+Nidoqueen,25,Bite
+Nidoqueen,33,Fury Swipes
+Nidoqueen,41,Crunch
+
+NidoranM,8,Leer
+NidoranM,12,Peck
+NidoranM,17,Double Kick
+NidoranM,23,Horn Attack
+NidoranM,30,Fury Attack
+NidoranM,38,Horn Drill
+
+Nidorino,8,Leer
+Nidorino,12,Peck
+Nidorino,18,Double Kick
+Nidorino,25,Horn Attack
+Nidorino,33,Fury Attack
+Nidorino,41,Horn Drill
+
+Nidoking,8,Leer
+Nidoking,12,Peck
+Nidoking,18,Double Kick
+Nidoking,25,Horn Attack
+Nidoking,33,Fury Attack
+Nidoking,41,Horn Drill
+
+Clefairy,4,Growl
+Clefairy,7,Sing
+Clefairy,10,Double Slap
+Clefairy,13,Defense Curl
+Clefairy,17,Minimize
+Clefairy,22,Metronome
+Clefairy,27,Body Slam
+Clefairy,34,Moonlight
+
+Clefable,4,Growl
+Clefable,7,Sing
+Clefable,10,Double Slap
+Clefable,13,Defense Curl
+Clefable,17,Minimize
+Clefable,22,Metronome
+Clefable,27,Body Slam
+Clefable,34,Moonlight
+
+Vulpix,7,Ember
+Vulpix,10,Quick Attack
+Vulpix,16,Confuse Ray
+Vulpix,21,Flame Wheel
+Vulpix,28,Will-O-Wisp
+Vulpix,34,Flamethrower
+Vulpix,40,Fire Spin
+
+Ninetales,7,Ember
+Ninetales,10,Quick Attack
+Ninetales,16,Confuse Ray
+Ninetales,21,Flame Wheel
+Ninetales,28,Will-O-Wisp
+Ninetales,34,Flamethrower
+Ninetales,40,Fire Spin
+
+Jigglypuff,5,Defense Curl
+Jigglypuff,9,Pound
+Jigglypuff,13,Disable
+Jigglypuff,17,Double Slap
+Jigglypuff,21,Rollout
+Jigglypuff,25,Body Slam
+Jigglypuff,29,Rest
+
+Wigglytuff,5,Defense Curl
+Wigglytuff,9,Pound
+Wigglytuff,13,Disable
+Wigglytuff,17,Double Slap
+Wigglytuff,21,Rollout
+Wigglytuff,25,Body Slam
+Wigglytuff,29,Rest
+
+Zubat,5,Supersonic
+Zubat,9,Bite
+Zubat,13,Confuse Ray
+Zubat,17,Wing Attack
+Zubat,21,Air Cutter
+Zubat,25,Mean Look
+Zubat,29,Poison Fang
+
+Golbat,5,Supersonic
+Golbat,9,Bite
+Golbat,13,Confuse Ray
+Golbat,17,Wing Attack
+Golbat,21,Air Cutter
+Golbat,25,Mean Look
+Golbat,29,Poison Fang
+
+Oddish,5,Sweet Scent
+Oddish,9,Poison Powder
+Oddish,13,Stun Spore
+Oddish,13,Sleep Powder
+Oddish,17,Acid
+Oddish,21,Mega Drain
+Oddish,25,Petal Dance
+
+Gloom,5,Sweet Scent
+Gloom,9,Poison Powder
+Gloom,13,Stun Spore
+Gloom,13,Sleep Powder
+Gloom,17,Acid
+Gloom,23,Mega Drain
+Gloom,29,Petal Dance
+
+Vileplume,5,Sweet Scent
+Vileplume,9,Poison Powder
+Vileplume,13,Stun Spore
+Vileplume,13,Sleep Powder
+Vileplume,17,Acid
+Vileplume,23,Mega Drain
+Vileplume,29,Petal Dance
+
+Paras,6,Stun Spore
+Paras,11,Poison Powder
+Paras,17,Leech Life
+Paras,22,Slash
+Paras,27,Spore
+Paras,33,Growth
+
+Parasect,6,Stun Spore
+Parasect,11,Poison Powder
+Parasect,17,Leech Life
+Parasect,22,Slash
+Parasect,27,Spore
+Parasect,33,Growth
+
+Venonat,5,Supersonic
+Venonat,11,Confusion
+Venonat,17,Poison Powder
+Venonat,23,Psybeam
+Venonat,29,Stun Spore
+Venonat,35,Signal Beam
+
+Venomoth,5,Supersonic
+Venomoth,11,Confusion
+Venomoth,17,Poison Powder
+Venomoth,23,Psybeam
+Venomoth,29,Stun Spore
+Venomoth,35,Signal Beam
+
+Diglett,5,Growl
+Diglett,9,Dig
+Diglett,17,Sand Attack
+Diglett,21,Slash
+Diglett,25,Earthquake
+
+Dugtrio,5,Growl
+Dugtrio,9,Dig
+Dugtrio,17,Sand Attack
+Dugtrio,21,Slash
+Dugtrio,25,Earthquake
+
+Meowth,6,Growl
+Meowth,12,Bite
+Meowth,17,Pay Day
+Meowth,24,Fury Swipes
+Meowth,30,Screech
+
+Persian,6,Growl
+Persian,12,Bite
+Persian,17,Pay Day
+Persian,24,Fury Swipes
+Persian,30,Screech
+
+Psyduck,5,Tail Whip
+Psyduck,10,Water Gun
+Psyduck,16,Confusion
+Psyduck,22,Fury Swipes
+Psyduck,28,Hydro Pump
+
+Golduck,5,Tail Whip
+Golduck,10,Water Gun
+Golduck,16,Confusion
+Golduck,22,Fury Swipes
+Golduck,28,Hydro Pump
+
+Dugtrio,5,Growl
+Dugtrio,9,Dig
+Dugtrio,17,Sand Attack
+Dugtrio,21,Slash
+Dugtrio,25,Earthquake
+
+Meowth,6,Growl
+Meowth,12,Bite
+Meowth,17,Pay Day
+Meowth,24,Fury Swipes
+Meowth,30,Screech
+
+Persian,6,Growl
+Persian,12,Bite
+Persian,17,Pay Day
+Persian,24,Fury Swipes
+Persian,30,Screech
+
+Psyduck,5,Tail Whip
+Psyduck,10,Water Gun
+Psyduck,16,Confusion
+Psyduck,22,Fury Swipes
+Psyduck,28,Hydro Pump
+
+Golduck,5,Tail Whip
+Golduck,10,Water Gun
+Golduck,16,Confusion
+Golduck,22,Fury Swipes
+Golduck,28,Hydro Pump
+
+Mankey,5,Low Kick
+Mankey,9,Fury Swipes
+Mankey,15,Karate Chop
+Mankey,21,Focus Energy
+Mankey,27,Seismic Toss
+Mankey,33,Cross Chop
+
+Primeape,5,Low Kick
+Primeape,9,Fury Swipes
+Primeape,15,Karate Chop
+Primeape,21,Focus Energy
+Primeape,27,Seismic Toss
+Primeape,35,Cross Chop
+
+Growlithe,7,Ember
+Growlithe,13,Bite
+Growlithe,19,Roar
+Growlithe,25,Flame Wheel
+Growlithe,31,Agility
+Growlithe,37,Flamethrower
+
+Arcanine,7,Ember
+Arcanine,13,Bite
+Arcanine,19,Roar
+Arcanine,25,Flame Wheel
+Arcanine,31,Agility
+Arcanine,37,Flamethrower
+
+Poliwag,7,Bubble
+Poliwag,13,Hypnosis
+Poliwag,19,Water Gun
+Poliwag,25,Double Slap
+Poliwag,31,Body Slam
+Poliwag,37,Hydro Pump
+
+Poliwhirl,7,Bubble
+Poliwhirl,13,Hypnosis
+Poliwhirl,19,Water Gun
+Poliwhirl,27,Double Slap
+Poliwhirl,35,Body Slam
+Poliwhirl,43,Hydro Pump
+
+Poliwrath,7,Bubble
+Poliwrath,13,Hypnosis
+Poliwrath,19,Water Gun
+Poliwrath,27,Double Slap
+Poliwrath,35,Body Slam
+Poliwrath,43,Hydro Pump
+
+Abra,16,Confusion
+
+Kadabra,16,Confusion
+Kadabra,21,Psybeam
+Kadabra,27,Recover
+Kadabra,33,Psychic
+
+Alakazam,16,Confusion
+Alakazam,21,Psybeam
+Alakazam,27,Recover
+Alakazam,33,Psychic
+
+Machop,7,Low Kick
+Machop,13,Karate Chop
+Machop,19,Seismic Toss
+Machop,25,Focus Energy
+Machop,31,Cross Chop
+
+Machoke,7,Low Kick
+Machoke,13,Karate Chop
+Machoke,19,Seismic Toss
+Machoke,25,Focus Energy
+Machoke,37,Cross Chop
+
+Machamp,7,Low Kick
+Machamp,13,Karate Chop
+Machamp,19,Seismic Toss
+Machamp,25,Focus Energy
+Machamp,37,Cross Chop
+
+Bellsprout,7,Growth
+Bellsprout,11,Wrap
+Bellsprout,15,Poison Powder
+Bellsprout,19,Stun Spore
+Bellsprout,23,Acid
+Bellsprout,27,Razor Leaf
+Bellsprout,33,Slam
+
+Weepinbell,7,Growth
+Weepinbell,11,Wrap
+Weepinbell,15,Poison Powder
+Weepinbell,19,Stun Spore
+Weepinbell,23,Acid
+Weepinbell,29,Razor Leaf
+Weepinbell,35,Slam
+
+Victreebel,7,Growth
+Victreebel,11,Wrap
+Victreebel,15,Poison Powder
+Victreebel,19,Stun Spore
+Victreebel,23,Acid
+Victreebel,29,Razor Leaf
+Victreebel,35,Slam
+
+Tentacool,7,Supersonic
+Tentacool,13,Constrict
+Tentacool,19,Acid
+Tentacool,25,Bubble Beam
+Tentacool,31,Barrier
+Tentacool,37,Poison Jab
+
+Tentacruel,7,Supersonic
+Tentacruel,13,Constrict
+Tentacruel,19,Acid
+Tentacruel,25,Bubble Beam
+Tentacruel,31,Barrier
+Tentacruel,37,Poison Jab
+
+Geodude,6,Defense Curl
+Geodude,11,Rock Throw
+Geodude,16,Magnitude
+Geodude,21,Self-Destruct
+Geodude,26,Rock Slide
+Geodude,31,Earthquake
+
+Graveler,6,Defense Curl
+Graveler,11,Rock Throw
+Graveler,16,Magnitude
+Graveler,21,Self-Destruct
+Graveler,26,Rock Slide
+Graveler,36,Earthquake
+
+Golem,6,Defense Curl
+Golem,11,Rock Throw
+Golem,16,Magnitude
+Golem,21,Self-Destruct
+Golem,26,Rock Slide
+Golem,36,Earthquake
+
+Ponyta,7,Tail Whip
+Ponyta,13,Ember
+Ponyta,19,Stomp
+Ponyta,25,Fire Spin
+Ponyta,31,Takedown
+Ponyta,37,Agility
+Ponyta,43,Flamethrower
+
+Rapidash,7,Tail Whip
+Rapidash,13,Ember
+Rapidash,19,Stomp
+Rapidash,25,Fire Spin
+Rapidash,31,Takedown
+Rapidash,37,Agility
+Rapidash,43,Flamethrower
+
+Slowpoke,6,Curse
+Slowpoke,11,Water Gun
+Slowpoke,17,Confusion
+Slowpoke,23,Disable
+Slowpoke,29,Headbutt
+Slowpoke,36,Amnesia
+Slowpoke,43,Psychic
+
+Slowbro,6,Curse
+Slowbro,11,Water Gun
+Slowbro,17,Confusion
+Slowbro,23,Disable
+Slowbro,29,Headbutt
+Slowbro,36,Amnesia
+Slowbro,43,Psychic
+
+Magnemite,6,Thunder Shock
+Magnemite,11,Supersonic
+Magnemite,17,Sonic Boom
+Magnemite,23,Thunder Wave
+Magnemite,29,Spark
+Magnemite,35,Lock-On
+Magnemite,41,Tri Attack
+
+Magneton,6,Thunder Shock
+Magneton,11,Supersonic
+Magneton,17,Sonic Boom
+Magneton,23,Thunder Wave
+Magneton,29,Spark
+Magneton,35,Lock-On
+Magneton,41,Tri Attack
+
+Farfetchd,7,Sand Attack
+Farfetchd,13,Leer
+Farfetchd,19,Fury Attack
+Farfetchd,25,Swords Dance
+Farfetchd,31,Agility
+Farfetchd,37,Slash
+
+Doduo,5,Growl
+Doduo,9,Pursuit
+Doduo,13,Fury Attack
+Doduo,17,Quick Attack
+Doduo,21,Tri Attack
+Doduo,25,Agility
+Doduo,29,Drill Peck
+
+Dodrio,5,Growl
+Dodrio,9,Pursuit
+Dodrio,13,Fury Attack
+Dodrio,17,Quick Attack
+Dodrio,21,Tri Attack
+Dodrio,25,Agility
+Dodrio,29,Drill Peck
+
+Seel,7,Growl
+Seel,13,Water Gun
+Seel,19,Headbutt
+Seel,25,Ice Shard
+Seel,31,Rest
+Seel,37,Take Down
+
+Dewgong,7,Growl
+Dewgong,13,Water Gun
+Dewgong,19,Headbutt
+Dewgong,25,Ice Shard
+Dewgong,31,Rest
+Dewgong,37,Take Down
+
+Grimer,7,Harden
+Grimer,13,Sludge
+Grimer,19,Minimize
+Grimer,25,Disable
+Grimer,31,Acid Armor
+Grimer,37,Sludge Bomb
+
+Muk,7,Harden
+Muk,13,Sludge
+Muk,19,Minimize
+Muk,25,Disable
+Muk,31,Acid Armor
+Muk,37,Sludge Bomb
+
+Shellder,7,Withdraw
+Shellder,13,Supersonic
+Shellder,19,Aurora Beam
+Shellder,25,Protect
+Shellder,31,Leer
+Shellder,37,Clamp
+
+Cloyster,7,Withdraw
+Cloyster,13,Supersonic
+Cloyster,19,Aurora Beam
+Cloyster,25,Protect
+Cloyster,31,Leer
+Cloyster,37,Clamp
+
+Gastly,8,Lick
+Gastly,13,Confuse Ray
+Gastly,19,Night Shade
+Gastly,25,Curse
+Gastly,31,Shadow Punch
+Gastly,37,Dream Eater
+
+Haunter,8,Lick
+Haunter,13,Confuse Ray
+Haunter,19,Night Shade
+Haunter,25,Curse
+Haunter,31,Shadow Punch
+Haunter,37,Dream Eater
+
+Gengar,8,Lick
+Gengar,13,Confuse Ray
+Gengar,19,Night Shade
+Gengar,25,Curse
+Gengar,31,Shadow Punch
+Gengar,37,Dream Eater
+
+Onix,7,Bind
+Onix,13,Rock Throw
+Onix,19,Harden
+Onix,25,Rage
+Onix,31,Slam
+Onix,37,Sandstorm
+
+Drowzee,7,Hypnosis
+Drowzee,13,Confusion
+Drowzee,19,Disable
+Drowzee,25,Headbutt
+Drowzee,31,Psychic
+
+Hypno,7,Hypnosis
+Hypno,13,Confusion
+Hypno,19,Disable
+Hypno,25,Headbutt
+Hypno,31,Psychic
+
+Krabby,7,Leer
+Krabby,13,Bubble Beam
+Krabby,19,Metal Claw
+Krabby,25,Stomp
+Krabby,31,Crabhammer
+
+Kingler,7,Leer
+Kingler,13,Bubble Beam
+Kingler,19,Metal Claw
+Kingler,25,Stomp
+Kingler,31,Crabhammer
+
+Voltorb,6,Screech
+Voltorb,11,Sonic Boom
+Voltorb,17,Self-Destruct
+Voltorb,23,Rollout
+Voltorb,29,Swift
+Voltorb,35,Explosion
+
+Electrode,6,Screech
+Electrode,11,Sonic Boom
+Electrode,17,Self-Destruct
+Electrode,23,Rollout
+Electrode,29,Swift
+Electrode,35,Explosion
+
+Electrode,6,Screech
+Electrode,11,Sonic Boom
+Electrode,17,Self-Destruct
+Electrode,23,Rollout
+Electrode,29,Swift
+Electrode,35,Explosion
+
+Exeggcute,7,Hypnosis
+Exeggcute,13,Reflect
+Exeggcute,19,Leech Seed
+Exeggcute,25,Confusion
+Exeggcute,31,Stun Spore
+Exeggcute,37,Psychic
+
+Exeggutor,7,Hypnosis
+Exeggutor,13,Reflect
+Exeggutor,19,Leech Seed
+Exeggutor,25,Confusion
+Exeggutor,31,Stun Spore
+Exeggutor,37,Psychic
+
+Cubone,7,Growl
+Cubone,13,Headbutt
+Cubone,19,Bone Club
+Cubone,25,Focus Energy
+Cubone,31,Bonemerang
+Cubone,37,Rage
+
+Marowak,7,Growl
+Marowak,13,Headbutt
+Marowak,19,Bone Club
+Marowak,25,Focus Energy
+Marowak,31,Bonemerang
+Marowak,37,Rage
+
+Hitmonlee,7,Focus Energy
+Hitmonlee,13,Double Kick
+Hitmonlee,19,Jump Kick
+Hitmonlee,25,Mega Kick
+Hitmonlee,31,Focus Blast
+Hitmonlee,37,High Jump Kick
+
+Hitmonchan,7,Agility
+Hitmonchan,13,Comet Punch
+Hitmonchan,19,Fire Punch
+Hitmonchan,19,Ice Punch
+Hitmonchan,19,Thunder Punch
+Hitmonchan,25,Mega Punch
+Hitmonchan,31,Focus Punch
+Hitmonchan,37,Counter
+
+Lickitung,7,Supersonic
+Lickitung,13,Defense Curl
+Lickitung,19,Stomp
+Lickitung,25,Disable
+Lickitung,31,Rollout
+Lickitung,37,Slam
+
+Koffing,7,Smog
+Koffing,13,SmokeScreen
+Koffing,19,Self-Destruct
+Koffing,25,Sludge
+Koffing,31,Haze
+Koffing,37,Explosion
+
+Weezing,7,Smog
+Weezing,13,SmokeScreen
+Weezing,19,Self-Destruct
+Weezing,25,Sludge
+Weezing,31,Haze
+Weezing,37,Explosion
+
+Rhyhorn,7,Horn Attack
+Rhyhorn,13,Stomp
+Rhyhorn,19,Fury Attack
+Rhyhorn,25,Scary Face
+Rhyhorn,31,Take Down
+Rhyhorn,37,Earthquake
+
+Rhydon,7,Horn Attack
+Rhydon,13,Stomp
+Rhydon,19,Fury Attack
+Rhydon,25,Scary Face
+Rhydon,31,Take Down
+Rhydon,37,Earthquake
+
+Chansey,7,Double Slap
+Chansey,13,Sing
+Chansey,19,Minimize
+Chansey,25,Defense Curl
+Chansey,31,Light Screen
+Chansey,37,Soft-Boiled
+
+Tangela,7,Constrict
+Tangela,13,Sleep Powder
+Tangela,19,Stun Spore
+Tangela,25,Vine Whip
+Tangela,31,Bind
+Tangela,37,Slam
+
+Kangaskhan,7,Comet Punch
+Kangaskhan,13,Bite
+Kangaskhan,19,Tail Whip
+Kangaskhan,25,Mega Punch
+Kangaskhan,31,Rage
+Kangaskhan,37,Endure
+
+Horsea,7,Smokescreen
+Horsea,13,Leer
+Horsea,19,Water Gun
+Horsea,25,Bubble Beam
+Horsea,31,Agility
+Horsea,37,Hydro Pump
+
+Seadra,7,Smokescreen
+Seadra,13,Leer
+Seadra,19,Water Gun
+Seadra,25,Bubble Beam
+Seadra,31,Agility
+Seadra,37,Hydro Pump
+
+Goldeen,7,Tail Whip
+Goldeen,13,Peck
+Goldeen,19,Fury Attack
+Goldeen,25,Water Pulse
+Goldeen,31,Horn Attack
+Goldeen,37,Agility
+
+Seaking,7,Tail Whip
+Seaking,13,Peck
+Seaking,19,Fury Attack
+Seaking,25,Water Pulse
+Seaking,31,Horn Attack
+Seaking,37,Agility
+
+Staryu,7,Harden
+Staryu,13,Water Gun
+Staryu,19,Recover
+Staryu,25,Swift
+Staryu,31,Minimize
+Staryu,37,Hydro Pump
+
+Starmie,7,Harden
+Starmie,13,Water Gun
+Starmie,19,Recover
+Starmie,25,Swift
+Starmie,31,Minimize
+Starmie,37,Hydro Pump
+
+MrMime,7,Barrier
+MrMime,13,Confusion
+MrMime,19,Light Screen
+MrMime,25,Reflect
+MrMime,31,Psychic
+MrMime,37,Encore
+
+Scyther,7,Quick Attack
+Scyther,13,Leer
+Scyther,19,Fury Cutter
+Scyther,25,Slash
+Scyther,31,Agility
+Scyther,37,Wing Attack
+
+Jynx,7,Lovely Kiss
+Jynx,13,Pound
+Jynx,19,Ice Punch
+Jynx,25,Confusion
+Jynx,31,Body Slam
+Jynx,37,Blizzard
+
+Electabuzz,7,Quick Attack
+Electabuzz,13,Thunder Shock
+Electabuzz,19,Low Kick
+Electabuzz,25,Swift
+Electabuzz,31,Thunder Punch
+Electabuzz,37,Thunderbolt
+
+Magmar,7,Ember
+Magmar,13,Smokescreen
+Magmar,19,Fire Punch
+Magmar,25,Smog
+Magmar,31,Flamethrower
+Magmar,37,Fire Blast
+Magmar,7,Ember
+Magmar,13,Smokescreen
+Magmar,19,Fire Punch
+Magmar,25,Smog
+Magmar,31,Flamethrower
+Magmar,37,Fire Blast
+
+Pinsir,7,Focus Energy
+Pinsir,13,Bind
+Pinsir,19,Seismic Toss
+Pinsir,25,Guillotine
+Pinsir,31,Slash
+Pinsir,37,Swords Dance
+
+Tauros,7,Tail Whip
+Tauros,13,Rage
+Tauros,19,Horn Attack
+Tauros,25,Scary Face
+Tauros,31,Take Down
+Tauros,37,Thrash
+
+Magikarp,5,Tackle
+Magikarp,15,Flail
+
+Gyarados,7,Bite
+Gyarados,13,Dragon Rage
+Gyarados,19,Leer
+Gyarados,25,Twister
+Gyarados,31,Hydro Pump
+Gyarados,37,Hyper Beam
+
+Lapras,7,Sing
+Lapras,13,Water Gun
+Lapras,19,Body Slam
+Lapras,25,Confuse Ray
+Lapras,31,Ice Beam
+Lapras,37,Hydro Pump
+
+Ditto,1,Transform
+
+Eevee,7,Sand Attack
+Eevee,13,Quick Attack
+Eevee,19,Bite
+Eevee,25,Take Down
+Eevee,31,Charm
+Eevee,37,Baton Pass
+
+Vaporeon,7,Water Gun
+Vaporeon,13,Quick Attack
+Vaporeon,19,Bite
+Vaporeon,25,Aurora Beam
+Vaporeon,31,Hydro Pump
+Vaporeon,37,Haze
+
+Jolteon,7,Thunder Shock
+Jolteon,13,Quick Attack
+Jolteon,19,Double Kick
+Jolteon,25,Pin Missile
+Jolteon,31,Thunderbolt
+Jolteon,37,Agility
+
+Flareon,7,Ember
+Flareon,13,Quick Attack
+Flareon,19,Bite
+Flareon,25,Fire Spin
+Flareon,31,Flamethrower
+Flareon,37,Smog
+
+Porygon,7,Conversion
+Porygon,13,Psybeam
+Porygon,19,Recover
+Porygon,25,Agility
+Porygon,31,Tri Attack
+Porygon,37,Sharpen
+
+Omanyte,7,Withdraw
+Omanyte,13,Water Gun
+Omanyte,19,Leer
+Omanyte,25,Rock Throw
+Omanyte,31,Spike Cannon
+Omanyte,37,Hydro Pump
+
+Omastar,7,Withdraw
+Omastar,13,Water Gun
+Omastar,19,Leer
+Omastar,25,Rock Throw
+Omastar,31,Spike Cannon
+Omastar,37,Hydro Pump
+
+Kabuto,7,Harden
+Kabuto,13,Scratch
+Kabuto,19,Absorb
+Kabuto,25,Slash
+Kabuto,31,Leer
+Kabuto,37,Hydro Pump
+
+Kabutops,7,Harden
+Kabutops,13,Scratch
+Kabutops,19,Absorb
+Kabutops,25,Slash
+Kabutops,31,Leer
+Kabutops,37,Hydro Pump
+
+Aerodactyl,7,Agility
+Aerodactyl,13,Bite
+Aerodactyl,19,Supersonic
+Aerodactyl,25,Ancient Power
+Aerodactyl,31,Take Down
+Aerodactyl,37,Hyper Beam
+
+Snorlax,7,Defense Curl
+Snorlax,13,Headbutt
+Snorlax,19,Rest
+Snorlax,25,Body Slam
+Snorlax,31,Snore
+Snorlax,37,Hyper Beam
+
+Articuno,7,Gust
+Articuno,13,Powder Snow
+Articuno,19,Mist
+Articuno,25,Ice Beam
+Articuno,31,Agility
+Articuno,37,Blizzard
+
+Zapdos,7,Thunder Shock
+Zapdos,13,Drill Peck
+Zapdos,19,Thunder Wave
+Zapdos,25,Agility
+Zapdos,31,Thunderbolt
+Zapdos,37,Thunder
+
+Moltres,7,Ember
+Moltres,13,Fire Spin
+Moltres,19,Agility
+Moltres,25,Flamethrower
+Moltres,31,Endure
+Moltres,37,Fire Blast
+
+Dratini,7,Thunder Wave
+Dratini,13,Wrap
+Dratini,19,Slam
+Dratini,25,Dragon Rage
+Dratini,31,Agility
+Dratini,37,Hyper Beam
+
+Dragonair,7,Thunder Wave
+Dragonair,13,Wrap
+Dragonair,19,Slam
+Dragonair,25,Dragon Rage
+Dragonair,31,Agility
+Dragonair,37,Hyper Beam
+
+Dragonite,7,Thunder Wave
+Dragonite,13,Wrap
+Dragonite,19,Slam
+Dragonite,25,Dragon Rage
+Dragonite,31,Agility
+Dragonite,37,Hyper Beam
+
+Mewtwo,7,Confusion
+Mewtwo,13,Disable
+Mewtwo,19,Psybeam
+Mewtwo,25,Swift
+Mewtwo,31,Psychic
+Mewtwo,37,Recover
+
+Mew,7,Transform
+Mew,13,Mega Punch
+Mew,19,Pound
+Mew,25,Metronome
+Mew,31,Psychic
+Mew,37,Ancient Power

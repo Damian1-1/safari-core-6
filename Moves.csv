@@ -1,0 +1,463 @@
+move,type,power
+Tackle,NORMAL,40
+Growl,NORMAL,0
+Leech Seed,GRASS,0
+Vine Whip,GRASS,45
+Poison Powder,POISON,0
+Sleep Powder,GRASS,0
+Razor Leaf,GRASS,55
+Sweet Scent,NORMAL,0
+Growth,NORMAL,0
+Synthesis,GRASS,0
+Solar Beam,GRASS,120
+
+Ember,FIRE,40
+Smokescreen,NORMAL,0
+Dragon Rage,DRAGON,40
+Scary Face,NORMAL,0
+Flamethrower,FIRE,90
+Slash,NORMAL,70
+Fire Spin,FIRE,35
+Wing Attack,FLYING,60
+
+Tail Whip,NORMAL,0
+Bubble,WATER,20
+Withdraw,WATER,0
+Water Gun,WATER,40
+Bite,DARK,60
+Rapid Spin,NORMAL,20
+Protect,NORMAL,0
+Rain Dance,WATER,0
+Hydro Pump,WATER,110
+
+String Shot,BUG,0
+Harden,NORMAL,0
+Confusion,PSYCHIC,50
+Stun Spore,GRASS,0
+Supersonic,NORMAL,0
+Whirlwind,NORMAL,0
+Gust,FLYING,40
+Psybeam,PSYCHIC,65
+Silver Wind,BUG,60
+
+Poison Sting,POISON,15
+Fury Attack,NORMAL,15
+Focus Energy,NORMAL,0
+Twineedle,BUG,25
+Rage,NORMAL,20
+Pursuit,DARK,40
+Pin Missile,BUG,25
+Agility,PSYCHIC,0
+
+Quick Attack,NORMAL,40
+Mirror Move,FLYING,0
+
+Leer,NORMAL,0
+Wrap,NORMAL,15
+Horn Attack,NORMAL,65
+Fury Swipes,NORMAL,18
+Horn Drill,NORMAL,0
+
+Pound,NORMAL,40
+Sing,NORMAL,0
+Double Slap,NORMAL,15
+Defense Curl,NORMAL,0
+Minimize,NORMAL,0
+Metronome,NORMAL,0
+Body Slam,NORMAL,85
+Moonlight,NORMAL,0
+
+Confuse Ray,GHOST,0
+Air Cutter,FLYING,55
+Mean Look,NORMAL,0
+Poison Fang,POISON,50
+
+Absorb,GRASS,20
+Acid,POISON,40
+Mega Drain,GRASS,40
+Petal Dance,GRASS,120
+
+Scratch,NORMAL,40
+Spore,GRASS,0
+Leech Life,BUG,20
+
+Psybeam,PSYCHIC,65
+Signal Beam,BUG,75
+
+Dig,GROUND,80
+Sand Attack,GROUND,0
+Earthquake,GROUND,100
+
+Pay Day,NORMAL,40
+Screech,NORMAL,0
+
+Water Gun,WATER,40
+Confusion,PSYCHIC,50
+Fury Swipes,NORMAL,18
+Hydro Pump,WATER,110
+
+Low Kick,FIGHTING,50
+Karate Chop,FIGHTING,50
+Seismic Toss,FIGHTING,0
+Cross Chop,FIGHTING,100
+
+Growth,NORMAL,0
+Wrap,NORMAL,15
+Poison Powder,POISON,0
+Stun Spore,GRASS,0
+Acid,POISON,40
+Razor Leaf,GRASS,55
+Slam,NORMAL,80
+
+Supersonic,NORMAL,0
+Constrict,NORMAL,10
+Bubble Beam,WATER,65
+Barrier,PSYCHIC,0
+Poison Jab,POISON,80
+
+Rock Throw,ROCK,50
+Magnitude,GROUND,0
+Self-Destruct,NORMAL,200
+Rock Slide,ROCK,75
+
+Stomp,NORMAL,65
+Take Down,NORMAL,90
+
+Curse,GHOST,0
+Disable,NORMAL,0
+Headbutt,NORMAL,70
+Amnesia,PSYCHIC,0
+Psychic,PSYCHIC,90
+
+Thunder Shock,ELECTRIC,40
+Sonic Boom,NORMAL,0
+Thunder Wave,ELECTRIC,0
+Spark,ELECTRIC,65
+Lock-On,NORMAL,0
+Tri Attack,NORMAL,80
+
+Sand Attack,GROUND,0
+Leer,NORMAL,0
+Fury Attack,NORMAL,15
+Swords Dance,NORMAL,0
+Slash,NORMAL,70
+
+Growl,NORMAL,0
+Pursuit,DARK,40
+Tri Attack,NORMAL,80
+Agility,PSYCHIC,0
+Drill Peck,FLYING,80
+
+Growl,NORMAL,0
+Water Gun,WATER,40
+Ice Shard,ICE,40
+Rest,PSYCHIC,0
+
+Harden,NORMAL,0
+Sludge,POISON,65
+Minimize,NORMAL,0
+Disable,NORMAL,0
+Acid Armor,POISON,0
+Sludge Bomb,POISON,90
+
+Withdraw,WATER,0
+Supersonic,NORMAL,0
+Aurora Beam,ICE,65
+Protect,NORMAL,0
+Clamp,WATER,35
+
+Lick,GHOST,30
+Night Shade,GHOST,0
+Curse,GHOST,0
+Shadow Punch,GHOST,60
+Dream Eater,PSYCHIC,100
+
+Bind,NORMAL,15
+Rock Throw,ROCK,50
+Harden,NORMAL,0
+Rage,NORMAL,20
+Slam,NORMAL,80
+Sandstorm,ROCK,0
+
+Hypnosis,PSYCHIC,0
+Confusion,PSYCHIC,50
+Disable,NORMAL,0
+Headbutt,NORMAL,70
+Psychic,PSYCHIC,90
+
+Leer,NORMAL,0
+Bubble Beam,WATER,65
+Metal Claw,STEEL,50
+Stomp,NORMAL,65
+Crabhammer,WATER,90
+
+Screech,NORMAL,0
+Sonic Boom,NORMAL,0
+Self-Destruct,NORMAL,200
+Rollout,ROCK,30
+Swift,NORMAL,60
+Explosion,NORMAL,250
+
+Reflect,PSYCHIC,0
+Leech Seed,GRASS,0
+Confusion,PSYCHIC,50
+Stun Spore,GRASS,0
+Psychic,PSYCHIC,90
+
+Growl,NORMAL,0
+Headbutt,NORMAL,70
+Bone Club,GROUND,65
+Focus Energy,NORMAL,0
+Bonemerang,GROUND,50
+Rage,NORMAL,20
+
+Double Kick,FIGHTING,30
+Jump Kick,FIGHTING,70
+Mega Kick,NORMAL,120
+Focus Blast,FIGHTING,120
+High Jump Kick,FIGHTING,130
+
+Agility,PSYCHIC,0
+Comet Punch,NORMAL,18
+Fire Punch,FIRE,75
+Ice Punch,ICE,75
+Thunder Punch,ELECTRIC,75
+Mega Punch,NORMAL,80
+Focus Punch,FIGHTING,150
+Counter,FIGHTING,0
+
+Supersonic,NORMAL,0
+Defense Curl,NORMAL,0
+Stomp,NORMAL,65
+Disable,NORMAL,0
+Rollout,ROCK,30
+Slam,NORMAL,80
+
+Smog,POISON,30
+SmokeScreen,NORMAL,0
+Self-Destruct,NORMAL,200
+Sludge,POISON,65
+Haze,ICE,0
+Explosion,NORMAL,250
+
+Horn Attack,NORMAL,65
+Stomp,NORMAL,65
+Fury Attack,NORMAL,15
+Scary Face,NORMAL,0
+Take Down,NORMAL,90
+Earthquake,GROUND,100
+
+Double Slap,NORMAL,15
+Sing,NORMAL,0
+Minimize,NORMAL,0
+Defense Curl,NORMAL,0
+Light Screen,PSYCHIC,0
+Soft-Boiled,NORMAL,0
+
+Constrict,NORMAL,10
+Sleep Powder,GRASS,0
+Stun Spore,GRASS,0
+Vine Whip,GRASS,45
+Bind,NORMAL,15
+Slam,NORMAL,80
+
+Comet Punch,NORMAL,18
+Bite,DARK,60
+Tail Whip,NORMAL,0
+Mega Punch,NORMAL,80
+Rage,NORMAL,20
+Endure,NORMAL,0
+
+Smokescreen,NORMAL,0
+Leer,NORMAL,0
+Water Gun,WATER,40
+Bubble Beam,WATER,65
+Agility,PSYCHIC,0
+Hydro Pump,WATER,110
+
+Tail Whip,NORMAL,0
+Peck,FLYING,35
+Fury Attack,NORMAL,15
+Water Pulse,WATER,60
+Horn Attack,NORMAL,65
+Agility,PSYCHIC,0
+
+Harden,NORMAL,0
+Water Gun,WATER,40
+Recover,NORMAL,0
+Swift,NORMAL,60
+Minimize,NORMAL,0
+Hydro Pump,WATER,110
+
+Barrier,PSYCHIC,0
+Confusion,PSYCHIC,50
+Light Screen,PSYCHIC,0
+Reflect,PSYCHIC,0
+Psychic,PSYCHIC,90
+Encore,NORMAL,0
+
+Quick Attack,NORMAL,40
+Leer,NORMAL,0
+Fury Cutter,BUG,40
+Slash,NORMAL,70
+Agility,PSYCHIC,0
+Wing Attack,FLYING,60
+
+Lovely Kiss,NORMAL,0
+Pound,NORMAL,40
+Ice Punch,ICE,75
+Confusion,PSYCHIC,50
+Body Slam,NORMAL,85
+Blizzard,ICE,110
+
+Thunder Shock,ELECTRIC,40
+Low Kick,FIGHTING,50
+Swift,NORMAL,60
+Thunder Punch,ELECTRIC,75
+Thunderbolt,ELECTRIC,90
+
+Ember,FIRE,40
+Smokescreen,NORMAL,0
+Fire Punch,FIRE,75
+Smog,POISON,30
+Flamethrower,FIRE,90
+Fire Blast,FIRE,110
+
+Vice Grip,NORMAL,55
+Focus Energy,NORMAL,0
+Seismic Toss,FIGHTING,0
+Guillotine,NORMAL,0
+Slash,NORMAL,70
+Swords Dance,NORMAL,0
+
+Tail Whip,NORMAL,0
+Rage,NORMAL,20
+Horn Attack,NORMAL,65
+Scary Face,NORMAL,0
+Take Down,NORMAL,90
+Thrash,NORMAL,90
+
+Splash,NORMAL,0
+Tackle,NORMAL,40
+Flail,NORMAL,0
+
+Bite,DARK,60
+Dragon Rage,DRAGON,40
+Leer,NORMAL,0
+Twister,DRAGON,40
+Hydro Pump,WATER,110
+Hyper Beam,NORMAL,150
+
+Sing,NORMAL,0
+Water Gun,WATER,40
+Body Slam,NORMAL,85
+Confuse Ray,GHOST,0
+Ice Beam,ICE,90
+Hydro Pump,WATER,110
+
+Transform,NORMAL,0
+
+Sand Attack,GROUND,0
+Quick Attack,NORMAL,40
+Bite,DARK,60
+Take Down,NORMAL,90
+Charm,NORMAL,0
+Baton Pass,NORMAL,0
+
+Water Gun,WATER,40
+Quick Attack,NORMAL,40
+Bite,DARK,60
+Aurora Beam,ICE,65
+Hydro Pump,WATER,110
+Haze,ICE,0
+
+Thunder Shock,ELECTRIC,40
+Quick Attack,NORMAL,40
+Double Kick,FIGHTING,30
+Pin Missile,BUG,25
+Thunderbolt,ELECTRIC,90
+Agility,PSYCHIC,0
+
+Ember,FIRE,40
+Quick Attack,NORMAL,40
+Bite,DARK,60
+Fire Spin,FIRE,35
+Flamethrower,FIRE,90
+Smog,POISON,30
+
+Conversion,NORMAL,0
+Psybeam,PSYCHIC,65
+Recover,NORMAL,0
+Agility,PSYCHIC,0
+Tri Attack,NORMAL,80
+Sharpen,NORMAL,0
+
+Withdraw,WATER,0
+Water Gun,WATER,40
+Leer,NORMAL,0
+Rock Throw,ROCK,50
+Spike Cannon,NORMAL,20
+Hydro Pump,WATER,110
+
+Harden,NORMAL,0
+Scratch,NORMAL,40
+Absorb,GRASS,20
+Slash,NORMAL,70
+Leer,NORMAL,0
+Hydro Pump,WATER,110
+
+Agility,PSYCHIC,0
+Bite,DARK,60
+Supersonic,NORMAL,0
+Ancient Power,ROCK,60
+Take Down,NORMAL,90
+Hyper Beam,NORMAL,150
+
+Defense Curl,NORMAL,0
+Headbutt,NORMAL,70
+Rest,PSYCHIC,0
+Body Slam,NORMAL,85
+Snore,NORMAL,50
+Hyper Beam,NORMAL,150
+
+Gust,FLYING,40
+Powder Snow,ICE,40
+Mist,ICE,0
+Ice Beam,ICE,90
+Agility,PSYCHIC,0
+Blizzard,ICE,110
+
+Thunder Shock,ELECTRIC,40
+Drill Peck,FLYING,80
+Thunder Wave,ELECTRIC,0
+Agility,PSYCHIC,0
+Thunderbolt,ELECTRIC,90
+Thunder,ELECTRIC,110
+
+Ember,FIRE,40
+Fire Spin,FIRE,35
+Agility,PSYCHIC,0
+Flamethrower,FIRE,90
+Endure,NORMAL,0
+Fire Blast,FIRE,110
+
+Thunder Wave,ELECTRIC,0
+Wrap,NORMAL,15
+Slam,NORMAL,80
+Dragon Rage,DRAGON,40
+Agility,PSYCHIC,0
+Hyper Beam,NORMAL,150
+
+Confusion,PSYCHIC,50
+Disable,NORMAL,0
+Psybeam,PSYCHIC,65
+Swift,NORMAL,60
+Psychic,PSYCHIC,90
+Recover,NORMAL,0
+
+Transform,NORMAL,0
+Mega Punch,NORMAL,80
+Pound,NORMAL,40
+Metronome,NORMAL,0
+Psychic,PSYCHIC,90
+Ancient Power,ROCK,60
